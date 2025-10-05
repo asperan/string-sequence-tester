@@ -2,5 +2,10 @@
 name = "string_sequence_tester"
 version = "0.1.0"
 edition = "2021"
+description = "Library for testing line sequences, primarily for proc-macro expansions."
+license = "MPL-2.0"
+repository = "https://github.com/asperan/string-sequence-tester"
+keywords = ["test", "string", "macro", "lines"]
+categories = ["development-tools"]
 
 [dependencies]
